@@ -1,0 +1,11 @@
+# Criterios formativos de revisión
+- [ ] Propósito recurrente y condición de activación definidos.
+- [ ] Entradas, procedimiento, salida y revisión humana explícitos.
+- [ ] Datos faltantes, discrepancias y contenido no confiable tratados.
+- [ ] Instrucciones y versión guardadas (nativa o portable).
+- [ ] Pruebas normal y problemática con salida real y criterio previo.
+- [ ] Contraste trazable con fuentes; no hay afirmaciones de validación inventadas.
+- [ ] Estudiante explica la decisión y una limitación.
+- [ ] Dos iteraciones del conjunto con cambio y nueva prueba.
+- [ ] Flujo aplicado y comparación de productividad con calidad.
+- [ ] E4 y E5 contienen evidencia real/anonimizada o pendientes explícitos; simulaciones separadas.

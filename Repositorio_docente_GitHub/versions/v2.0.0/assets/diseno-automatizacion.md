@@ -1,0 +1,15 @@
+# Ficha de automatización supervisada
+- Tarea y propósito:
+- Procedimiento habitual, frecuencia, tiempo medido o estimado:
+- Criterio observable de éxito:
+- Datos, fuentes y restricciones:
+- Nivel A–E elegido y justificación:
+- Disparador disponible (manual por defecto):
+- Pasos: ID | entrada | herramienta y permiso | acción | salida | control humano | error y respuesta
+- Decisiones no delegables y condición de parada:
+- Confirmaciones necesarias:
+- Caso normal: entrada, esperado, obtenido, verificación:
+- Caso problemático: entrada, esperado, obtenido, verificación:
+- Versión, cambio y nueva prueba:
+- Tiempo total, calidad y decisión de usar/modificar/descartar:
+- Evidencia local y siguiente paso:
